@@ -1,0 +1,65 @@
+{
+  "updated": "2026-12-15",
+  "name": "Chidchamai Chanamarn",
+  "public_location": "Pathum Thani 12000, Thailand",
+  "professional_headline": "Senior IT Application Support Specialist (Tier 2)",
+  "experience_claim": "Over 8 years",
+  "experience": [
+    {
+      "heading_and_context": [
+        "Senior IT Application Support Specialist (Tier 2)",
+        "Ngern Tid Lor Public Company Limited 1 Jul 2023 – 31 May 2025 Insurance Brokerage IT Support · Official Thai title translated"
+      ],
+      "responsibilities": [
+        "Provided Tier 2 production support for enterprise applications supporting branch operations, insurance brokerage, accounting and finance, payments, TIDLOR Card, CRM, and banking integrations.",
+        "Monitored application health and operational issues through Kibana, Grafana, and Dynatrace; analyzed application logs and monitored batch job execution.",
+        "Managed escalated incidents and service requests through Jira, ServiceNow, and help desk systems; monitored SLAs and followed issues through resolution.",
+        "Participated in major incident management and on-call support, coordinating escalation and service restoration with technical teams and vendors.",
+        "Investigated recurring application issues through problem management and RCA, contributing to corrective solutions and process improvements.",
+        "Supported change management, release management, deployments, UAT, and production verification testing (PVT) to validate application changes.",
+        "Investigated data and transaction issues using SQL Server, Oracle, MySQL, and PostgreSQL; worked with joins, subqueries, stored procedures, and production data corrections.",
+        "Troubleshot API and integration issues using Postman and application logs; supported Windows Server environments.",
+        "Prepared incident reports, daily and monthly operational reports, and knowledge base documentation; contributed to operational automation and process improvement."
+      ]
+    },
+    {
+      "heading_and_context": [
+        "Senior IT Application Support",
+        "Ocean Life Insurance Public Company Limited 1 Mar 2017 – 1 Aug 2022 IT Support and Services · IT Research and Development"
+      ],
+      "responsibilities": [
+        "Responsible for supporting the operation of internal applications at the head office and branch offices, investigating issues affecting business users and providing solutions and system usage guidance.",
+        "Answered user calls and provided first-response technical assistance and basic application troubleshooting.",
+        "Collaborated with IT teams to analyze the causes of issues in internally developed software applications used by employees and branch service teams.",
+        "Created request logs and recorded solutions in help desk software to maintain a history of support activities.",
+        "Performed application testing to reproduce and investigate problems reported by users.",
+        "Coordinated with relevant departments and technical teams to resolve specific application issues and advise users.",
+        "Monitored and followed up outstanding tickets, unresolved tasks and backlogs in the help desk workflow system."
+      ]
+    },
+    {
+      "heading_and_context": [
+        "IT Application Support",
+        "Abstract Computers Co., Ltd. Apr 2015 – Nov 2016"
+      ],
+      "responsibilities": [
+        "Provided workaround solutions for application support issues to help users continue their work.",
+        "Handled support delivery tasks, resolving application incidents and fulfilling user requests.",
+        "Provided product support through application troubleshooting and software maintenance.",
+        "Developed and maintained expertise in the workflows of related applications."
+      ]
+    }
+  ],
+  "skills_text": "Technical Skills\nSearch by skill or category\nIT Service Management\nTier 2 Production Support\nIncident Management\nMajor Incident Management\nProblem Management\nChange Management\nSLA Monitoring\nJira\nServiceNow\nHelp Desk\nRoot Cause Analysis\nOn-call Support\nMonitoring & Integration\nKibana\nGrafana\nDynatrace\nPostman\nApplication Log Analysis\nBatch Job Monitoring\nAPI Troubleshooting\nWindows Server\nDatabases & SQL\nMicrosoft SQL Server\nOracle\nMySQL\nPostgreSQL\nSQL JOIN\nSubqueries\nStored Procedures\nProduction Data Correction\nTesting & Operations\nUAT\nPVT\nRelease Management\nDeployment Support\nVendor Coordination\nKnowledge Base\nIncident Reporting\nAutomation\nProcess Improvement\nBusiness Applications\nBranch Operations\nInsurance Brokerage\nAccounting & Finance\nPayments\nTIDLOR Card\nCRM\nBanking Integrations\nDevelopment · Hands-on Practice\nC\nPython\nHTML\nCSS\nJavaScript\nUnix Shell\nGit\nGitHub\nVS Code\nDebugging\nTest Cases\nAI · Applied Projects & Design\nGenerative AI\nChatGPT\nPrompt Engineering\nAI-assisted Development\nAI Agents · Workflow Design\nTask Decomposition\nQuality Review\nAdditional Technical Knowledge\nVisual Basic\nC#\n.NET\nMicroservices Architecture\nMicrosoft Office\nData Analytics · Assessed Training\nData Analytics\nData-driven Business\nSQL Data Investigation (professional)\nKPI Analysis\nCampaign ROI Analysis\nData Visualization\nData Quality Review\nChart.js (project)",
+  "projects_text": "Continuous learning · 2026\nDevelopment, Data Analytics & AI\nSelected practice, prototypes and workflow design — separate from professional employment.\nData Analytics · Workshop capstone\nRetailCo — CEO Campaign Analytics Dashboard\nHTML · CSS · JavaScript · Chart.js · Thai/English dashboard\nExecutive decision-support dashboard comparing three retail marketing campaigns across four regions. The supplied project presents 303 records over 18 months (Jan 2024–Jun 2025).\n303\nrecords\n18\nmonths\n3\ncampaigns\n4\nregions\nData quality review, KPI comparison, campaign ROI and incremental profit analysis.\nMonthly trends, risk assessment, and executive recommendations: scale, maintain or pause.\nInteractive dashboard with six sections and a Thai/English language toggle.\nWorkshop case study, not an employer project or verified commercial outcome. Figures and recommendations are presented in the supplied dashboard; underlying dataset has not been independently audited.\nView Data Analytics sample ↗\nTraining certificates\nGoogle Drive access is governed by the owner's sharing settings.\nAssessed training · PSU SDE\nModule 3: Data Analytics\nPrince of Songkla University · 1 Aug 2026\nCompleted data analytics training and passed the course assessment, as documented by the Certificate of Achievement and Certificate of Participation.\nProgramming practice\n42 Bangkok C Piscine\nC · Unix Shell · Git\nExercises in pointers, strings, arrays, structures, memory allocation, recursion, command-line arguments and backtracking.\nHands-on practice\nPython Essentials & Python + AI\nPython · VS Code\nCommand-line calculators, expense tracking, input validation, debugging and assertion-based tests.\nDesign & experimentation\nAI Agent Workflow Design\nPrompt Engineering · AI Agents\nDesigned role-based agent workflows for task delegation, requirements, code review, testing and quality gates. Production deployment is not claimed.\nSelected web development work · 2026\nWeb Programming\nTraining and AI-assisted project work, separate from professional employment.\nWeb application prototype · 42 Bangkok Rush-derived project\nHikari StressCare\nHTML · CSS · JavaScript · Responsive Web Design · GitHub Pages · AI-assisted Development\nA wellness web application prototype featuring a structured stress assessment, self-care content, demo login/register and a dashboard. Built through hands-on practice and AI-assisted development.\n18\nassessment questions\n13.57 / 13.57\nWeb Programming course level\n3\ncore web technologies\n2026\ntraining & project\nResponsive page layout, navigation and interactive assessment flow.\nDemo login/register and dashboard; self-care and wellness content.\nVersion control and GitHub Pages prototype hosting; AI-assisted coding, debugging and iterative design.\nLearning prototype, not a production authentication or medical diagnosis system. The link is the previously recorded project address; current uptime has not been independently verified.\nOpen Hikari StressCare ↗\nView GitHub source ↗\nView training credentials\nCertificate of Completion · 42 Bangkok (KMITL)\nWeb Programming Essentials — Discovery Piscine\n12–16 Oct 2026 · Reached level 13.57 out of 13.57. Certificate [DPWEB06].",
+  "education_text": "Education\nSakonnakhon Rajabhat University\nBachelor of Education Program in Innovation and Computer Education\n2010 – 2015 · GPA 3.54\n42 Bangkok\n2026 · Hands-on training and programming practice: C Piscine, Web Programming Essentials, Python Essentials and Python + AI.\nPrince of Songkla University · PSU SDE\nModule 3: Data Analytics · Upskill/Reskill 2026\nCertificate of Achievement and Participation · 1 Aug 2026\nSaharajrungsarid School\nHigh School Certificate · 2007 – 2009",
+  "links": {
+    "supporting_documents": "https://drive.google.com/drive/u/3/folders/1cyOKW_Pu5a5ACjlmfKelP7u4K_VJN1Il",
+    "data_analytics_sample": "https://drive.google.com/file/d/1PyivXw1ZrmyflhKyTDw-BHh92_gvyMyd/view?usp=sharing",
+    "hikari_stresscare": "https://mokarumokaruja-beep.github.io/hikari-stresscare/",
+    "hikari_source": "https://github.com/mokarumokaruja-beep/hikari-stresscare"
+  },
+  "certificate_catalog": "../website/certificates.js",
+  "source": "V6 website and prior documented sources; Hikari project address recorded in prior work; live uptime unverified.",
+  "general_resume": "../website/Chidchamai_Chanamarn_Resume.pdf"
+}

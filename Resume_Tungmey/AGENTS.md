@@ -1,0 +1,3 @@
+# Resume_Tungmey repository instructions
+
+Read `SKILL.md` for resume/portfolio tasks. `website/` is the V6 master; `reference/` records verified facts and source provenance. Keep all 20 duties (9/7/4), 11 certificate records and project evidence. `job-applications/` is separate from the website. Do not bundle old versions, duplicated offline HTML or redundant images. Retain one original per certificate and employment letter in local-only/; never commit or deploy that folder. Keep this repository private; do not deploy to public Pages or change Drive permissions without explicit authorization. Report actual QA and blockers.
